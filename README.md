@@ -1,0 +1,2 @@
+# Frontend-Development-Projects
+A collection of frontend development projects built using HTML, CSS, and JavaScript, including forms, form validation, and simple interactive websites.
