@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body{
+    height: 100vh; 
+    background: #010320;
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+}
+.circle-animation{
+    position: relative;
+    width: 256px;
+    height: 256px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.circle-animation span{
+    position: absolute;
+    width: 32px;
+    height: 6px;
+    background: #070b33;
+    border-radius: 8px;
+    transform: scale(2.2) rotate(calc(var(--i) *
+    (360deg / 50)));
+    transform-origin: 110px;
+    margin-right: 193px;
+    animation: animateBlink 3s linear infinite;
+    animation-delay: calc(var(--i) * (3s / 50));
+}
+@keyframes animateBlink{
+   0%{
+    background: #40f504;
+   }
+   25%{
+    background: #040b54;
+   }
+}
+.form-box{ 
+    position: absolute;
+    width: 400px;
+    margin: auto;
+    margin-top: 10px; 
+    padding: 30px;
+}
+.form-box h2{
+    text-align: center;
+    color: #40f504;
+    font-size: 28px; 
+}
+.input-box{
+    position: relative;
+    margin-bottom: 65px;
+}
+.input-box input{ 
+    position: absolute;
+    width: 70%;
+    height: 40px;
+    border-radius: 40px;
+    padding:5px 10px;
+    border: 2px solid #2c4766;  
+    background: transparent;
+    margin-top: 25px;
+    margin-left: 50px;
+    position: absolute;
+    outline: none;
+    color: white;
+}
+.input-box input:hover{
+    border: 2px solid #40f504;
+}
+.input-box label{
+    position: absolute;
+    color: #40f504;
+    font-size: 14px;
+    pointer-events: none;
+    transition: 0.4s ease all;
+    margin-left: 70px; 
+    margin-top: 35px;
+   }
+ .input-box input:focus~label,
+ .input-box input:valid~label{
+    margin-top: 15px;
+    font-size: 14px;
+    background: #010320;
+    padding: 0 6px;
+    color: #40f504;
+    border-color: #40f504;
+ }
+ .forgot{ 
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    margin-top: 70px; 
+ }
+ .forgot a{ 
+    text-align: center;
+    margin-top: 73px; 
+    color: #40f504;
+    text-decoration: none;
+    font-size: 14px;  
+    font-weight: 600;
+ }
+ .forgot a:hover{  
+    text-decoration: underline;
+ }
+ .btn{
+    width: 70%;
+    height: 40px;
+    margin-top: 10px;
+    margin-left: 50px;
+    border-radius: 40px;
+    border: none;
+    background: #40f504;
+    color: black;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .5s;
+ }
+ .btn:hover{
+    background: rgba(9, 255, 0, .6); 
+ }
+ .signup-link{ 
+    text-align: center;
+    margin-top: 20px;
+ }
+ .signup-link a{
+    text-decoration: none;
+    color: #40f504;
+    font-size: 14px;
+    font-weight: 700;
+ }
+.signup-link a:hover{
+    color: white;
+}
+
