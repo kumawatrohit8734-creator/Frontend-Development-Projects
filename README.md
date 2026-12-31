@@ -6,3 +6,4 @@ A collection of frontend development projects built using HTML, CSS, and JavaScr
 3. Login Page - HTML & CSS login page with gradient background and centered card design
 4. Register Form - HTML & CSS login and register widget side by side with Facebook and Google buttons
 5. Sign Up Form - HTML & CSS login and signup form with toggle tabs
+6. Login Signup Widget - HTML & CSS login and signup cards side by side on blue background with Facebook and Google buttons
