@@ -1,0 +1,147 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: Arial, sans-serif; 
+	overflow: hidden;
+}
+body{ 
+	height: 100vh;
+    background: #0d2c40;  
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+ 
+h2{
+    color: #f0eaea;
+	font-size: 25px; 
+	margin-bottom: 10px;
+	text-align: center; 
+} 
+.container{ 
+	position: relative;  
+	display: flex;
+	flex-wrap: wrap;
+	gap: 30px;
+} 
+.form-box{   
+    background: #fff;
+	color: #000;
+	border-radius: 6px;
+	width: 350px;
+	height: 430px;
+	padding: 30px;
+	text-align: center;
+}
+.form-box.login{
+	padding: 60px 20px 0 20px; 
+}
+.form-box.register{
+	padding: 20px 20px 0 20px;
+}
+form{   
+    width: 100%;
+    gap: 20px; 
+}
+.form-box h3{
+    text-align: center; 
+	margin-bottom: 40px;
+	font-size: 24px;
+}
+.input-box{
+	position: relative;
+	margin-bottom: 30px 0;
+}
+.input-box input{ 
+	width: 100%;
+	padding: 12px;
+	margin: 8px 0;
+	border: 1px solid #ccc;
+	outline: none;
+	border-radius: 5px;
+}
+.btn{
+	width: 100%;
+	padding: 12px;
+	background: #1b4f72;
+	color: white;
+	border: none;
+	border-radius: 20px;
+	margin-top: 10px;
+	cursor: pointer;
+}
+.btn:hover{
+	background: #154360;
+}
+.social-btn{ 
+	position: relative;
+	display: flex;
+	justify-content: space-between;
+	margin-top: 20px;
+}
+.facebook-btn i{    
+	position: absolute; 
+	color: #ccc; 
+	font-size: 22px; 
+	top: 50%;
+	left: 33%; 
+	transform: translateY(-50%);  
+}
+.google-btn i{    
+	position: absolute; 
+	color: #333; 
+	font-size: 22px; 
+	top: 50%;
+	right: 40px; 
+	transform: translateY(-50%);  
+}
+ .facebook-btn,
+.google-btn{
+	flex: 1;
+	padding: 10px 20px;
+	display: flex;
+	align-items: center;
+	gap: 5px;
+	border: none;
+	font-weight: bold;
+	font-size: 15px;
+	cursor: pointer;
+	 
+}
+.facebook-btn{
+	background: #3b5998;
+	color: white;
+	border-top-left-radius: 50px;
+	border-bottom-left-radius: 50px;
+	border-top-right-radius: 0;
+	border-bottom-right-radius: 0;
+}
+.google-btn{
+	background: white;
+	color: #444;
+	border: 1px solid #ccc;
+	border-top-left-radius: 0;
+	border-bottom-left-radius: 0;
+	border-top-right-radius: 50px;
+	border-bottom-right-radius: 50px;
+} 
+.bottom-text{
+	margin-top: 25px;
+	font-size: 15px;
+	color: #444;  
+}  
+footer p{
+	margin-top: 15px;
+	font-size: 14px;
+	color: #ccc;
+	text-align: center;
+}
+@media (max-width:768){
+	.form-container{
+		flex-direction: column;
+		align-items: center;
+	}
+}
+
