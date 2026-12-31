@@ -3,3 +3,4 @@ A collection of frontend development projects built using HTML, CSS, and JavaScr
 # Projects
 1. Animated Form - HTML & CSS rotating animation login form
 2. Login Form - HTML & CSS simple login form design
+3. Login Page - HTML & CSS login page with gradient background and centered card design
