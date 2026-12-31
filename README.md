@@ -9,3 +9,4 @@ A collection of frontend development projects built using HTML, CSS, and JavaScr
 6. Login Signup Widget - HTML & CSS login and signup cards side by side on blue background with Facebook and Google buttons
 7. Analog Clock - HTML, CSS & JavaScript analog clock with dark background and red numbers
 8. Animated Register Form - HTML, CSS & JavaScript animated login and register form with sliding purple panel
+9. Calculator - HTML, CSS & JavaScript calculator with dark design
