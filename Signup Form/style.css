@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+body{
+    background: linear-gradient(to bottom, #000000 50%, #a18cd1 50%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{ 
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+    display: flex; 
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.form-box{
+    background: #fff;
+    width: 380px;
+    height: 470px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+@media (max-width: 768px){
+    .container{
+        flex-direction: column;
+    }
+}
+ h2{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.toggle-btn{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px; 
+}
+.toggle-btn button{
+    flex: 1;
+    padding: 10px 0;
+    border: none;
+    background: #eaeaea;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+    border-radius: 6px;
+}
+.toggle-btn button.active{
+    background: linear-gradient(to right, #040c84, #0b39ef);
+    color: white;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    width: 88%;
+    gap: 20px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.form-box input{
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+}
+.forgot{
+    color: #007bff;
+    font-size: 14px;
+    margin-bottom: 15px;
+    text-decoration: none;
+}
+.submit-btn{
+    background: linear-gradient(to right, #040c84, #0b39ef);
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.bottom-text{
+    text-align: center;
+    font-size: 14px;
+    margin-top: 20px;
+}
+.bottom-text a{
+    color: #007bff;
+    text-decoration: none;
+}
+.submit{
+    margin-top: 20px;
+    background: linear-gradient(to right, #040c84, #0b39ef);
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
