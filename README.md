@@ -34,7 +34,3 @@ A collection of frontend development projects built using HTML, CSS, and JavaScr
 - Clickable indicator dots to jump to any slide
 - Hover effect on dots
 - Smooth transitions between images
-# Built With
-HTML
-CSS
-JavaScript
