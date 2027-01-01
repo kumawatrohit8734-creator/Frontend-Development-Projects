@@ -10,8 +10,7 @@ A collection of frontend development projects built using HTML, CSS, and JavaScr
 7. Analog Clock - HTML, CSS & JavaScript analog clock with dark background and red numbers
 8. Animated Register Form - HTML, CSS & JavaScript animated login and register form with sliding purple panel
 9. Calculator - HTML, CSS & JavaScript calculator with dark design
-10. # Cyber Crime Tracker  
-A frontend website for tracking and investigating cyber crime cases
+10. Cyber Crime Tracker - A frontend website for tracking and investigating cyber crime cases
 # Features
 - Welcome popup on page load
 - Secure Agent Login
@@ -29,3 +28,13 @@ A frontend website for tracking and investigating cyber crime cases
 - HTML
 - CSS
 - JavaScript
+11. Img Slider - A responsive image slider built with HTML, CSS, & JavaScript
+# Features
+- Previous and Next buttons
+- Clickable indicator dots to jump to any slide
+- Hover effect on dots
+- Smooth transitions between images
+# Built With
+HTML
+CSS
+JavaScript
