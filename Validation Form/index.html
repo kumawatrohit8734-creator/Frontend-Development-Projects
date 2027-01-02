@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validation Form</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{   
+            height: 100vh;
+            background: linear-gradient(to bottom, #02021e, #2d0137);
+            font-family: 'poppins',sans-serif; 
+            overflow: hidden;
+        }
+        #form{ 
+            width: 360px; 
+            box-shadow: 0 0 10px; 
+            border: 1px solid #10bceb;
+            margin: 100px auto;
+            padding: 20px 30px;
+            border-radius: 6px;
+            transform: translateY(-10%);
+            box-shadow: 0 0 15px #0ef        
+        }  
+        #form h1{ 
+            text-align: center;
+            color: white;
+            margin-top: 5px;
+        }
+        #form label{
+             font-size: 14px; 
+             font-weight: 700;
+             color: white;
+             margin-top: 20px;
+        }
+        #form .input-box{
+            display: flex;
+            flex-direction: column; 
+        }
+        #form .input-box input{
+            display: block;
+            width: 100%;
+            border-radius: 4px;
+            border: 2px solid #10bceb;
+            font-size: 14px;
+            padding: 10px;
+            transition: all 0.3s ease;
+        }
+        .input-box input:focus{
+            outline: 0;
+            border-color: #00bfff;
+            box-shadow: 0 0 10px rgba(0,191,255,0.4);
+            transform: scale(1.02);
+        }
+        .error{
+            color: red;
+            font-size: 12px;
+        }
+        button{
+            width: 100%;
+            padding: 8px;
+            color: navy;
+            font-size: 20px; 
+            font-weight: 900;
+            background: #00bfff;
+            border: none;
+            border-radius: 4px;
+            margin-top: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        button:hover{
+            background: rgba(0,0,255,.1);
+            background-color: #0099cc;
+            transform: scale(1.02);
+            box-shadow: 0 0 15px rgba(0,191,255,0.5);
+        }  
+        @keyframes fadeIn{
+            form{
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to{
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <form id="form">
+            <h1>Signup Form</h1> 
+            <div class="input-box">
+                <label for="username">Username</label>
+                <input id="username" name="username" type="text">
+                <div id="UsernameError" class="error"></div>
+            </div>
+             <div class="input-box">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email">
+                <div id="emailError" class="error"></div>
+            </div>
+             <div class="input-box">
+                <label for="password">Password</label>
+                <input id="password" name="password" type="password">
+                <div id="passwordError" class="error"></div>
+            </div>
+            <div class="input-box">
+                <label for="password">Password again</label>
+                <input id="password2" name="password2" type="password">
+                <div id="password2Error" class="error"></div>
+            </div>
+            <button type="submit">Signup</button>
+        </form>
+    </div>
+</body>
+<script src="script.js"></script>
+ </html>
