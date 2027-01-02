@@ -48,3 +48,9 @@ A collection of frontend development projects built using HTML, CSS, and JavaScr
   - Mark a task as completed
   - Delete a task from the list
   - Clean card design on a blue-purple gradient background
+16. University Clone - A university clone built with HTML, CSS & JavaScript
+# Features
+  - Navigation bar with logo and menu links
+  - Smooth scrolling to a section on clicking its menu link
+  - Sections fade in slide up on scroll
+  - Active menu link is highlighted for the section in view
