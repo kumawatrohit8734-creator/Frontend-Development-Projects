@@ -29,15 +29,16 @@ A collection of frontend development projects built using HTML, CSS, and JavaScr
 - HTML
 - CSS
 - JavaScript
-11. Img Slider - A responsive image slider built with HTML, CSS, & JavaScript
+13. Img Slider - A responsive image slider built with HTML, CSS, & JavaScript
 # Features
 - Previous and Next buttons
 - Clickable indicator dots to jump to any slide
 - Hover effect on dots
 - Smooth transitions between images
-12. Login Page - A modern login and registration page with an animated background, built with HTML, CSS, JavaScript
+14. Login Page - A modern login and registration page with an animated background, built with HTML, CSS, JavaScript
 Features
 - Login Form
 - Register Form
 - Switch between Login and Register without reloading the page
 - Animated background image with color-changing effect using hue-rotate animation 
+15. Login Sign Up Animation Form - A login and sign up page with a sliding animation to switch between Login and Sign Up Form, built with HTML, CSS & JavaScript
