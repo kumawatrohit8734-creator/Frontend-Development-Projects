@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body{ 
+    text-align: center;  
+    background-color: #060476;
+}
+header{
+    background: #000980; 
+    padding: 8px;
+    color: #f4f4f4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+.logo{
+     font-size: 18px;
+     padding-left: 20px; 
+}
+.logo img{ 
+    margin-left: 6px;
+    width: 170px;
+    height: 40px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+nav{
+     display: flex;
+     gap: 8px;
+     margin-right: 30px;
+}
+nav a{
+     color: white;
+     text-decoration: none; 
+     display: inline-block;
+     padding: 8px 12px;
+     font-size: 18px;
+     font-weight: 700;
+}
+ nav a:hover{   
+    color: #30e706;
+ }
+ section{
+    min-height: 80vh;
+    padding: 60px 10px;
+    margin-top: 80px;
+    background: #f8f9fa;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+ }
+  
+ img{
+    width: 100%;
+    max-width: 80%;
+    height: 75%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin: 20px 0;
+ }
+ h1{
+    font-size: 33px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #800653;
+    pointer-events: none;
+ }
+ p{
+    font-size: 18px;
+    font-weight: 700;
+    color: #cf1a9c;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+    pointer-events: none;
+ }
+ ul{
+    color: white;
+    list-style: none;
+    padding: 0;
+    max-width: 600px;
+    margin: 20px auto;
+ }
+ ul li{
+    margin: 5px 0;
+    font-size: 18px;
+    background: #ec0580;
+    margin: 8px 0;
+    padding: 6px;
+    border-radius: 5px;
+    pointer-events: none;
+ } 
+ h3{
+    color: #82dc14;
+    pointer-events: none;
+ } 
+ @media (max-width: 800px){
+    header{
+        flex-direction: column;
+        text-align: center;
+    }
+    nav{
+        flex-direction: column;
+        margin-top: 10px; 
+    }
+    nav a{
+        display: inline-block;
+        width: 80%;
+    }
+    section{
+        padding: 40px 10px;
+    }
+    h1{
+        font-size: 24px; 
+    }
+    p, ul li{
+        font-size: 16px;
+    }
+ }
