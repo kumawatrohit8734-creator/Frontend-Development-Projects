@@ -7,10 +7,11 @@ A collection of frontend development projects built using HTML, CSS, and JavaScr
 4. Register Form - HTML & CSS login and register widget side by side with Facebook and Google buttons
 5. Sign Up Form - HTML & CSS login and signup form with toggle tabs
 6. Login Signup Widget - HTML & CSS login and signup cards side by side on blue background with Facebook and Google buttons
-7. Analog Clock - HTML, CSS & JavaScript analog clock with dark background and red numbers
-8. Animated Register Form - HTML, CSS & JavaScript animated login and register form with sliding purple panel
-9. Calculator - HTML, CSS & JavaScript calculator with dark design
-10. Cyber Crime Tracker - A frontend website for tracking and investigating cyber crime cases
+7. Portfolio Website - A personal portfolio website built with HTML & CSS
+8. Analog Clock - HTML, CSS & JavaScript analog clock with dark background and red numbers
+9. Animated Register Form - HTML, CSS & JavaScript animated login and register form with sliding purple panel
+10. Calculator - HTML, CSS & JavaScript calculator with dark design
+11. Cyber Crime Tracker - A frontend website for tracking and investigating cyber crime cases
 # Features
 - Welcome popup on page load
 - Secure Agent Login
